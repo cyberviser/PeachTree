@@ -1,0 +1,23 @@
+{
+  "dataset": "/home/_0ai_/PeachTree/datasets/raw/governance-sim-20260425.jsonl",
+  "generated": "2026-04-25T10:21:20.438246+00:00",
+  "examples_count": 1,
+  "source_proposals": 7,
+  "domain": "governance",
+  "format": "hancock_conversational",
+  "examples": [
+    {
+      "generator": "extract_governance_dataset.py",
+      "generator_version": "1.0.0",
+      "timestamp": "2026-04-25T10:21:20.437510+00:00",
+      "proposal_source": "examples/proposals/treasury-grant.json",
+      "simulation_sources": [
+        "build/governance/sim-artifact.json"
+      ],
+      "digest_sha256": "0507803c10180f48c1bcdb892cc52375a285e6ece1e8935ca16a459696ce91fa",
+      "domain": "governance",
+      "safety_gate": "passed",
+      "license": "Apache-2.0"
+    }
+  ]
+}
